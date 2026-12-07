@@ -38,3 +38,10 @@ require_conversation_resolution = { value = true, override_allowed = false }
 [branch_protection]
 require_pull_request_reviews = { value = true, override_allowed = false }
 enforce_admins = { value = false, override_allowed = true }
+
+# Fork and mirror creation (ADR-010). Disabled unless set explicitly.
+[creation_capabilities]
+fork_enabled                  = true
+source_history_mirror_enabled = true
+source_only_mirror_enabled    = true
+allowed_source_owners         = ["glitchgrove", "pvandervelde"]
