@@ -37,6 +37,7 @@ require_conversation_resolution = { value = true, override_allowed = false }
 # Branch protection
 [branch_protection]
 require_pull_request_reviews = { value = true, override_allowed = false }
+required_approving_review_count = { value = 1, override_allowed = true }
 enforce_admins = { value = false, override_allowed = true }
 
 # Fork and mirror creation (ADR-010). Disabled unless set explicitly.
